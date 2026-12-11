@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="images/GithubBanner.png" width="100%" alt="Joost Vermeulen - Senior Software Developer & Technical Lead" />
+</p>
+
 # Hi, I'm a Software Developer & Technical Lead 👋
 
 I’m a software developer passionate about designing, building and improving reliable, scalable software solutions.
